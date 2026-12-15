@@ -1,8 +1,8 @@
 # Missed the 9 a.m. Call — Best One-Line Excuse
 
 ![make.fun badge](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09.svg)
-![rank](https://make.fun/badge/kongfuchongerhao/entry-missed-call-20261215/rank.svg)
-![reward](https://make.fun/badge/kongfuchongerhao/entry-missed-call-20261215/reward.svg)
+![rank](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/kongfuchongerhao/entry-missed-call-20261215/rank.svg)
+![reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/kongfuchongerhao/entry-missed-call-20261215/reward.svg)
 
 A tiny entry for the make.fun bounty
 [Missed the 9 a.m. call — best one-line excuse](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09).
